@@ -199,18 +199,3 @@ A host can be fully pingable with its web server down, and fully un-pingable (IC
 - **Repeatable infrastructure, not one-off clicking.** Stage 4's full-VPC rebuild proves the same topology can be reconstructed faster and more consistently the second time.
 - **CLI-aware.** The project extension into AWS CLI / CloudShell for EC2 provisioning inside the public subnet shows the console isn't the only — or final — interface to this design.
 
----
-
-## Source Projects
-
-| # | Title | Link |
-|---|---|---|
-| 1 | Build a Virtual Private Cloud | [learn.nextwork.org/projects/aws-networks-vpc](http://learn.nextwork.org/projects/aws-networks-vpc) |
-| 2 | VPC Traffic Flow and Security | [learn.nextwork.org/projects/aws-networks-security](http://learn.nextwork.org/projects/aws-networks-security) |
-| 3 | Creating a Private Subnet | [learn.nextwork.org/projects/aws-networks-private](http://learn.nextwork.org/projects/aws-networks-private) |
-| 4 | Launching VPC Resources | [learn.nextwork.org/projects/aws-networks-ec2](http://learn.nextwork.org/projects/aws-networks-ec2) |
-| 5 | Testing VPC Connectivity | [learn.nextwork.org/projects/aws-networks-connectivity](http://learn.nextwork.org/projects/aws-networks-connectivity) |
-
----
-
-**Built as part of AWS SAA-C03 preparation**, treating the certification's networking domain as something to actually construct and break, not just memorize.
